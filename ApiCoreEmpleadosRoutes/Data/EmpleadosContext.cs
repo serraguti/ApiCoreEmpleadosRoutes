@@ -1,4 +1,4 @@
-﻿using ApiCoreEmpleadosRoutes.Models;
+﻿using NugetApiModels.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace ApiCoreEmpleadosRoutes.Data
